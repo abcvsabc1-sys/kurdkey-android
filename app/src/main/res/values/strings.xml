@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KurdKey</string>
+    <string name="ime_name">KurdKey - کیبۆردی کوردی</string>
+    <string name="subtype_kurdish_sorani">کوردی (سۆرانی)</string>
+    <string name="subtype_kurdish_latin">Kurdî (Kurmancî)</string>
+    <string name="subtype_english">English (US)</string>
+    <string name="subtype_arabic">العربية</string>
+    <string name="subtype_persian">فارسی</string>
+</resources>

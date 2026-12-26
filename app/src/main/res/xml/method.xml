@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.kurdkey.smartkeyboard.MainActivity"
+    android:supportsSwitchingToNextInputMethod="true">
+
+    <subtype
+        android:name="ckb"
+        android:label="@string/subtype_kurdish_sorani"
+        android:imeSubtypeLocale="ckb_IQ"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="false" />
+
+    <subtype
+        android:name="en"
+        android:label="@string/subtype_english"
+        android:imeSubtypeLocale="en_US"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="true" />
+
+    <subtype
+        android:name="ar"
+        android:label="@string/subtype_arabic"
+        android:imeSubtypeLocale="ar"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="false" />
+
+    <subtype
+        android:name="fa"
+        android:label="@string/subtype_persian"
+        android:imeSubtypeLocale="fa"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="false" />
+
+    <subtype
+        android:name="kmr"
+        android:label="@string/subtype_kurdish_latin"
+        android:imeSubtypeLocale="ku_TR"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="true" />
+</input-method>
